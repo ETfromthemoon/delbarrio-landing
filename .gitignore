@@ -68,6 +68,7 @@ out/
 build/
 dist/
 *.tsbuildinfo
+node_modules.broken*/
 node_modules.broken/
 
 # Vercel
