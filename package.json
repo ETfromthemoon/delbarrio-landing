@@ -1,17 +1,19 @@
 {
-  "name": "scaffold-tmp",
+  "name": "delbarrio-landing",
   "version": "0.1.0",
   "private": true,
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint .",
+    "type-check": "tsc --noEmit"
   },
   "dependencies": {
     "next": "16.3.2",
     "react": "19.2.8",
-    "react-dom": "19.2.8"
+    "react-dom": "19.2.8",
+    "lucide-react": "^0.468.0"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
